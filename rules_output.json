@@ -1,0 +1,250 @@
+[
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-001",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "NIST is responsible for developing information security standards and guidelines, including minimum requirements\nfor federal information systems, but such standards and guidelines shall not apply to national security systems\nwithout the express approval of appropriate federal officials exercising policy authority over such systems.",
+    "category": "Technical",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-002",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Nothing in this publication should be taken to contradict the standards and guidelines made mandatory and binding\non federal agencies by the Secretary of Commerce under statutory authority.",
+    "category": "Technical",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-003",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Nor should these guidelines be\ninterpreted as altering or superseding the existing authorities of the Secretary of Commerce, Director of the OMB, or\nany other federal official.",
+    "category": "Technical",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-004",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "While security solutions have been designed to deal with these issues in\ntypical IT systems, special precautions must be taken when introducing these same solutions to\nOT environments.",
+    "category": "Technical",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-005",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "1\nNIST SP 800-82r3 Guide to Operational Technology (OT) Security\nSeptember 2023\nOT cybersecurity programs should always be part of broader OT safety and reliability programs\nat both industrial sites and enterprise cybersecurity programs because cybersecurity is essential\nto the safe and reliable operation of modern industrial processes.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-006",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "OT security objectives typically prioritize integrity and availability, followed by\nconfidentiality, but also must consider safety as an overarching priority.",
+    "category": "Safety",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-007",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "The OT system should also use a\nnetwork topology that has multiple layers, with the most critical communications\noccurring in the most secure and reliable layer.",
+    "category": "Quality",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-008",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "A combination of physical\naccess controls should be used, such as locks, card readers, and/or guards.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-009",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "This includes deploying security\npatches in as expeditious a manner as possible after testing them under field conditions,\ndisabling all unused ports and services and ensuring that they remain disabled, restricting\nOT user privileges to only those that are required for each user’s role, tracking and\nmonitoring audit trails, and using security controls such as antivirus software and file\nintegrity checking software where technically feasible to prevent, deter, detect, and\nmitigate malware.",
+    "category": "Quality",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-010",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Keys of OT assets like programmable logic controllers (PLCs) and\n2\nNIST SP 800-82r3 Guide to Operational Technology (OT) Security\nSeptember 2023\nsafety systems should be in the “Run” position at all times unless they are being actively\nprogrammed.",
+    "category": "Safety",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-011",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Critical components should have a redundant counterpart.",
+    "category": "Technical",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-012",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Additionally, if a component\nfails, it should fail in a manner that does not generate unnecessary traffic on the OT or\nother networks nor causes another problem elsewhere, such as a cascading event.",
+    "category": "Technical",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-013",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "The OT\nsystem should also allow for graceful degradation, such as moving from “normal\noperation” with full automation to “emergency operation” with operators more involved\nand less automation to “manual operation” with no automation.",
+    "category": "Safety",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-014",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "At a minimum, the cybersecurity team should\nconsist of a member of the organization’s IT staff, a control engineer, a control system operator,\na network and system security expert, a member of the management staff, and a member of the\nphysical security department.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-015",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "For continuity and completeness, the cybersecurity team should\nconsult with the control system vendor and/or system integrator as well.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-016",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "The cybersecurity team\nshould coordinate closely with site management (e.g., facility superintendent) and the company’s\nChief Information Officer (CIO) or Chief Security Officer (CSO), who – along with the Chief\nExecutive Officer (CEO) or Chief Operating Officer (COO) – accepts complete responsibility\nand accountability for the cybersecurity of the OT system and for any safety incidents, reliability\nincidents, or equipment damage caused directly or indirectly by cyber incidents.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-017",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "An effective\ncybersecurity program for an OT system should apply a strategy known as “defense in depth,”\nwhile calls for layering security mechanisms such that the impact of a failure in any one\nmechanism is minimized.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-018",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "This team should draw\nupon the wealth of information available from the ongoing Federal Government, industry\ngroup, vendor, and standards activities listed in Appendix D.",
+    "category": "Process",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-019",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "The\ndocument should not be used purely as a checklist to secure a specific system.",
+    "category": "Quality",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-020",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Readers of this document should\nbe acquainted with general computer security concepts and communication protocols, such as\nthose used in networking.",
+    "category": "Quality",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-021",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Although electric power generation facility operation is\ncontrolled by a DCS, the DCS must communicate with the SCADA system to coordinate\nproduction output with transmission and distribution demands.",
+    "category": "Technical",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-SP-800-82-Rev3-022",
+    "source_document": "NIST SP 800-82 Rev.3",
+    "section": "Auto-extracted",
+    "rule_text": "Systems must be able to detect unsafe conditions and trigger actions to reduce\nunsafe conditions to safe ones.",
+    "category": "Technical",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-CSF-20-001",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "The CSF does not prescribe how outcomes should be achieved.",
+    "category": "Technical",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-002",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "Available through\nthe NIST CSF website, the CSF and these supplementary resources from NIST and others should\nbe viewed as a “CSF portfolio” to help manage and reduce risks.",
+    "category": "Safety",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-003",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "Cybersecurity risks are expanding constantly, and managing those risks must be a continuous\nprocess.",
+    "category": "Security",
+    "criticality": "High"
+  },
+  {
+    "rule_id": "NIST-CSF-20-004",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "The CSF should be used in conjunction with other resources (e.g., frameworks, standards,\nguidelines, leading practices) to better manage cybersecurity risks and inform the overall\nmanagement of information and communications technology (ICT) risks at an enterprise level.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-005",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "CSF Functions\nThe Functions should be addressed concurrently.",
+    "category": "Technical",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-006",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "Actions that support GOVERN, IDENTIFY, PROTECT,\nand DETECT should all happen continuously, and actions that support RESPOND and RECOVER\nshould be ready at all times and happen when cybersecurity incidents occur.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-007",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "Determine what types of information the Profile\nshould include for the selected CSF outcomes, and document the needed information.",
+    "category": "Quality",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-008",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "CSF Tiers for cybersecurity risk governance and management\nTiers should complement an organization’s cybersecurity risk management methodology rather\nthan replace it.",
+    "category": "Security",
+    "criticality": "Medium"
+  },
+  {
+    "rule_id": "NIST-CSF-20-009",
+    "source_document": "NIST CSF 2.0",
+    "section": "Auto-extracted",
+    "rule_text": "Suggestions for other resources to reference on the NIST CSF website, including\nadditional QSG topics, should be directed to cyberframework@nist.gov.",
+    "category": "Security",
+    "criticality": "Medium"
+  }
+]

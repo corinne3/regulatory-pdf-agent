@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fetch": {
+      "command": "C:\\Users\\a949635\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\mcp-server-fetch.exe",
+      "args": []
+    }
+  }
+}
