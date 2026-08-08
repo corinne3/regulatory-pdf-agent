@@ -112,13 +112,13 @@ Each extracted rule follows this schema:
 
 This demonstrator is directly transferable to any Atos client in a regulated sector:
 
-- **Railway (SNCF, DB, Infrabel):** extract rules from EN 50128, EN 50129, EN 50159
+- **Railway:** extract rules from EN 50128, EN 50129, EN 50159
 - **Energy:** extract rules from IEC 62443, NERC CIP
 - **Healthcare:** extract rules from MDR 2017/745, ISO 13485
 - **Finance:** extract rules from DORA, Basel III, MiFID II
 - **Cybersecurity:** extract rules from NIS2, ISO 27001, NIST CSF
 
-The rule engine output (JSON) is designed to feed directly into automated compliance validation pipelines — such as the Mistral NG documentary coherence validation system developed at Atos SmartSI.
+The rule engine output (JSON) is designed to feed directly into automated compliance validation pipelines used in industrial and regulated environments.
 
 ---
 
